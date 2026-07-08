@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Stop-Process -Id 12876 -Force -ErrorAction SilentlyContinue)",
+      "PowerShell(& \"node_modules\\\\electron\\\\dist\\\\electron.exe\" \"electron-check.cjs\")",
+      "PowerShell(& \"node_modules\\\\electron\\\\dist\\\\electron.exe\" \"verify.cjs\")",
+      "PowerShell(Write-Output \"ELECTRON_RUN_AS_NODE = '$env:ELECTRON_RUN_AS_NODE'\")"
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@source "../renderer";
+@source "../components";
+@source "../hooks";
+@source "../store";
+
+:root {
+  /* Colors */
+  --color-bg:             #1a1a1a;
+  --color-panel:          #242424;
+  --color-surface:        #2e2e2e;
+  --color-border:         #3a3a3a;
+  --color-text-primary:   #e5e5e5;
+  --color-text-secondary: #a0a0a0;
+  --color-text-disabled:  #555555;
+  --color-accent:         #3b82f6;
+  --color-accent-hover:   #2563eb;
+  --color-success:        #22c55e;
+  --color-warning:        #f59e0b;
+  --color-error:          #ef4444;
+
+  /* Typography */
+  --font-family:   'Inter', system-ui, sans-serif;
+  --font-xs:       11px;
+  --font-sm:       12px;
+  --font-base:     13px;
+  --font-md:       14px;
+  --font-lg:       16px;
+  --font-xl:       20px;
+  --font-normal:   400;
+  --font-medium:   500;
+  --font-semibold: 600;
+}
+
+/* Re-declares the tokens above in Tailwind's @theme namespace (var() indirection,
+   not new values) so utilities like bg-panel / text-md / font-semibold are
+   generated from this single source of truth instead of Tailwind's defaults. */
+@theme {
+  --color-bg:             var(--color-bg);
+  --color-panel:          var(--color-panel);
+  --color-surface:        var(--color-surface);
+  --color-border:         var(--color-border);
+  --color-text-primary:   var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-disabled:  var(--color-text-disabled);
+  --color-accent:         var(--color-accent);
+  --color-accent-hover:   var(--color-accent-hover);
+  --color-success:        var(--color-success);
+  --color-warning:        var(--color-warning);
+  --color-error:          var(--color-error);
+
+  --font-sans: var(--font-family);
+  --text-xs:   var(--font-xs);
+  --text-sm:   var(--font-sm);
+  --text-base: var(--font-base);
+  --text-md:   var(--font-md);
+  --text-lg:   var(--font-lg);
+  --text-xl:   var(--font-xl);
+
+  --font-weight-normal:   var(--font-normal);
+  --font-weight-medium:   var(--font-medium);
+  --font-weight-semibold: var(--font-semibold);
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  overflow: hidden;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  font-family: var(--font-family);
+  font-size: var(--font-base);
+  font-weight: var(--font-normal);
+}
